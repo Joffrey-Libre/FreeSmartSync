@@ -4,7 +4,7 @@
 
 > Idée & conception : Joffrey | Développement : Claude (Anthropic) | Licence : GPL v3
 
-🌐 **Site officiel** : [joffrey-d.github.io/FreeSmartSync](https://joffrey-d.github.io/FreeSmartSync/)
+🌐 **Site officiel** : [joffrey-libre.github.io/FreeSmartSync](https://joffrey-libre.github.io/FreeSmartSync/)
 ✉️ **Contact** : freesmartsync@free.fr
 
 ---
